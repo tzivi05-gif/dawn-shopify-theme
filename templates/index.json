@@ -9,12 +9,16 @@
  */
 {
   "sections": {
+    "custom-hero": {
+      "type": "custom-hero"
+    },
     "main": {
       "type": "hello-world",
       "settings": {}
     }
   },
   "order": [
+    "custom-hero",
     "main"
   ]
 }
